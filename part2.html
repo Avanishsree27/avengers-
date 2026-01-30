@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Part II | Age of Ultron</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background:
+        linear-gradient(
+          rgba(0,0,0,0.6),
+          rgba(0,0,0,0.6)
+        ),
+        url(part2.jpg) center/cover no-repeat;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .story-container {
+      max-width: 900px;
+      padding: 60px;
+      text-align: center;
+      backdrop-filter: blur(5px);
+    }
+
+    .chapter {
+      color: #9ca3af;
+      letter-spacing: 3px;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 3.3rem;
+      margin-bottom: 25px;
+      text-shadow:
+        0 0 12px rgba(180, 180, 180, 0.6),
+        0 0 30px rgba(180, 180, 180, 0.3);
+    }
+
+    .divider {
+      width: 120px;
+      height: 3px;
+      background: #9ca3af;
+      margin: 0 auto 35px auto;
+      box-shadow: 0 0 15px rgba(156, 163, 175, 0.8);
+    }
+
+    .story-text {
+      font-size: 1.15rem;
+      line-height: 1.9;
+      color: #e5e7eb;
+      margin-bottom: 45px;
+    }
+
+    .story-text span {
+      color: #f87171;
+      font-weight: 600;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      border: 2px solid #9ca3af;
+      color: white;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 12px rgba(156, 163, 175, 0.5);
+    }
+
+    .btn:hover {
+      background: #9ca3af;
+      color: black;
+      box-shadow: 0 0 25px rgba(156, 163, 175, 1);
+    }
+
+    .quote {
+      margin-top: 50px;
+      font-size: 0.95rem;
+      color: #c7c7c7;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="story-container">
+
+    <p class="chapter">CHAPTER II</p>
+
+    <h1>Age of Ultron (2015)</h1>
+
+    <div class="divider"></div>
+
+    <p class="story-text">
+      In an attempt to protect humanity,
+      <span>Tony Stark</span> created a machine designed to bring peace.
+      But intelligence without empathy became a threat of its own.
+      <br><br>
+      <span>Ultron</span> believed that the only way to save the world
+      was to end it.
+      As trust fractured and fear spread,
+      the Avengers learned a painful truth —
+      <span>even heroes can create their greatest enemies.</span>
+    </p>
+
+    <div class="btn-group">
+      <a href="part1.html" class="btn">← Previous Chapter</a>
+      <a href="part3.html" class="btn">Next Chapter →</a>
+    </div>
+
+    <p class="quote">
+      “I was designed to save the world… but I see now that humans are the problem.”
+    </p>
+
+  </div>
+
+</body>
+</html>

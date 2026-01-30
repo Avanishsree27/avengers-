@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Part I | The Avengers</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background:
+        linear-gradient(
+          rgba(0,0,0,0.6),
+          rgba(0,0,0,0.6)
+        ),
+        url(part1.jpg) center/cover no-repeat;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .story-container {
+      max-width: 900px;
+      padding: 60px;
+      text-align: center;
+      backdrop-filter: blur(4px);
+    }
+
+    .chapter {
+      color: #ff4d4d;
+      letter-spacing: 3px;
+      font-size: 0.9rem;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: 3.4rem;
+      margin-bottom: 25px;
+      text-shadow:
+        0 0 10px rgba(255, 77, 77, 0.6),
+        0 0 25px rgba(255, 77, 77, 0.4);
+    }
+
+    .divider {
+      width: 120px;
+      height: 3px;
+      background: crimson;
+      margin: 0 auto 35px auto;
+      box-shadow: 0 0 15px crimson;
+    }
+
+    .story-text {
+      font-size: 1.15rem;
+      line-height: 1.9;
+      color: #e6e6e6;
+      margin-bottom: 45px;
+    }
+
+    .story-text span {
+      color: #ff4d4d;
+      font-weight: 600;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 30px;
+      border: 2px solid #ff4d4d;
+      color: white;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 12px rgba(255, 77, 77, 0.4);
+    }
+
+    .btn:hover {
+      background: #ff4d4d;
+      color: black;
+      box-shadow: 0 0 25px rgba(255, 77, 77, 0.9);
+    }
+
+    .quote {
+      margin-top: 50px;
+      font-size: 0.95rem;
+      color: #bdbdbd;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="story-container">
+
+    <p class="chapter">CHAPTER I</p>
+
+    <h1>The Avengers (2012)</h1>
+
+    <div class="divider"></div>
+
+    <p class="story-text">
+      When <span>Loki</span> arrived on Earth with a vision of domination,
+      humanity stood on the edge of collapse.
+      To face an enemy beyond imagination,
+      <span>Nick Fury</span> initiated a daring idea —
+      to assemble individuals who could fight battles no single hero could win.
+      <br><br>
+      What followed was chaos, conflict, and resistance —
+      but from that chaos emerged unity.
+      Six heroes, each flawed, each powerful,
+      stood together for the first time and proved that
+      <span>heroes are not born — they are chosen.</span>
+    </p>
+
+    <div class="btn-group">
+      <a href="story.html" class="btn">← Back to Saga</a>
+      <a href="part2.html" class="btn">Next Chapter →</a>
+    </div>
+
+    <p class="quote">
+      “There was an idea… to bring together a group of remarkable people.”
+    </p>
+
+  </div>
+
+</body>
+</html>

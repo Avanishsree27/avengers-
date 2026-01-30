@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Iron Man | Avengers</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background:
+        linear-gradient(
+          rgba(0,0,0,0.5),
+          rgba(0,0,0,0.5)
+        ),
+        url(ironman.jpg) center/cover no-repeat;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-container {
+      max-width: 900px;
+      padding: 65px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-tag {
+      color: #f59e0b;
+      letter-spacing: 3px;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 3.6rem;
+      margin-bottom: 25px;
+      text-shadow:
+        0 0 15px rgba(245,158,11,0.8),
+        0 0 35px rgba(245,158,11,0.5);
+    }
+
+    .divider {
+      width: 140px;
+      height: 3px;
+      background: #f59e0b;
+      margin: 0 auto 40px auto;
+      box-shadow: 0 0 22px #f59e0b;
+    }
+
+    .hero-text {
+      font-size: 1.15rem;
+      line-height: 1.9;
+      color: #fde68a;
+      margin-bottom: 45px;
+    }
+
+    .hero-text span {
+      color: #fbbf24;
+      font-weight: 600;
+    }
+
+    .traits {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 45px;
+    }
+
+    .trait {
+      padding: 12px 26px;
+      border-radius: 25px;
+      border: 1.8px solid #f59e0b;
+      font-size: 0.9rem;
+      box-shadow: 0 0 14px rgba(245,158,11,0.6);
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 13px 32px;
+      border-radius: 30px;
+      border: 2px solid #f59e0b;
+      color: white;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 18px rgba(245,158,11,0.7);
+    }
+
+    .btn:hover {
+      background: #f59e0b;
+      color: black;
+      box-shadow: 0 0 36px rgba(245,158,11,1);
+    }
+
+    .quote {
+      margin-top: 50px;
+      font-size: 1rem;
+      color: #fde68a;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero-container">
+
+    <p class="hero-tag">GENIUS • BILLIONAIRE • HERO</p>
+
+    <h1>Iron Man</h1>
+
+    <div class="divider"></div>
+
+    <p class="hero-text">
+      A man who turned intelligence into armor,
+      <span>Tony Stark</span> proved that heroes are not born —
+      they are built.
+      <br><br>
+      From weapons to wisdom, from ego to sacrifice,
+      Iron Man stood at the center of the Avengers,
+      always ready to do what others could not.
+      In the end, he gave everything —
+      <span>not because he had to, but because he chose to.</span>
+    </p>
+
+    <div class="traits">
+      <div class="trait">Genius Mind</div>
+      <div class="trait">Innovation</div>
+      <div class="trait">Leadership</div>
+      <div class="trait">Sacrifice</div>
+    </div>
+
+    <a href="gallery.html" class="btn">← Back to Gallery</a>
+
+    <p class="quote">
+      “I am Iron Man.”
+    </p>
+
+  </div>
+
+</body>
+</html>

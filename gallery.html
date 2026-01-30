@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Heroes Gallery | Avengers</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #0f172a, #000);
+      color: white;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #cbd5f5;
+      margin-bottom: 60px;
+      font-size: 1.1rem;
+    }
+
+    .gallery {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 35px;
+    }
+
+    .hero-card {
+      position: relative;
+      height: 360px;
+      border-radius: 20px;
+      overflow: hidden;
+      text-decoration: none;
+      color: white;
+      box-shadow:
+        0 0 18px rgba(59,130,246,0.35),
+        0 0 40px rgba(59,130,246,0.15);
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .hero-card:hover {
+      transform: translateY(-10px) scale(1.04);
+      box-shadow:
+        0 0 30px rgba(59,130,246,0.7),
+        0 0 70px rgba(59,130,246,0.5);
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(65%);
+    }
+
+    .overlay {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      padding: 25px;
+      background: linear-gradient(to top, rgba(0,0,0,0.95), transparent);
+    }
+
+    .overlay h2 {
+      font-size: 1.6rem;
+      letter-spacing: 1px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 70px;
+      color: #9ca3af;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Avengers Gallery</h1>
+  <p class="subtitle">
+    Every hero has a story. Choose yours.
+  </p>
+
+  <div class="gallery">
+    <a href="captainmarvel.html" class="hero-card">
+    <img src="captain marvel.jpg" alt="Captain Marvel">
+    <div class="overlay"><h2>Captain Marvel</h2></div>
+  </a>
+
+    <a href="ironman.html" class="hero-card">
+      <img src="ironman.jpg" alt="Iron Man">
+      <div class="overlay"><h2>Iron Man</h2></div>
+    </a>
+
+    <a href="captainamerica.html" class="hero-card">
+      <img src="captain america.jpg" alt="Captain America">
+      <div class="overlay"><h2>Captain America</h2></div>
+    </a>
+
+    <a href="thor.html" class="hero-card">
+      <img src="thor.jpg" alt="Thor">
+      <div class="overlay"><h2>Thor</h2></div>
+    </a>
+
+    <a href="hulk.html" class="hero-card">
+      <img src="hulk.jpg" alt="Hulk">
+      <div class="overlay"><h2>Hulk</h2></div>
+    </a>
+
+    <a href="spiderman.html" class="hero-card">
+      <img src="spiderman.jpg" alt="Spider-Man">
+      <div class="overlay"><h2>Spider-Man</h2></div>
+    </a>
+
+    <a href="doctorstrange.html" class="hero-card">
+      <img src="dr strange.jpg" alt="Doctor Strange">
+      <div class="overlay"><h2>Doctor Strange</h2></div>
+    </a>
+
+    <a href="blackpanther.html" class="hero-card">
+      <img src="black panther.jpg" alt="Black Panther">
+      <div class="overlay"><h2>Black Panther</h2></div>
+    </a>
+
+  </div>
+
+  <p class="footer">
+    “Heroes are defined by what they stand for.” ⚡
+  </p>
+
+</body>
+</html>

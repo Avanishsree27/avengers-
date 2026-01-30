@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Marvel Saga | Avengers Story</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #111827, #000000);
+      color: white;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #cfcfcf;
+      margin-bottom: 60px;
+      font-size: 1.1rem;
+    }
+
+    .story-grid {
+      max-width: 1200px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 35px;
+    }
+
+    .story-card {
+      position: relative;
+      height: 380px;
+      border-radius: 20px;
+      overflow: hidden;
+      text-decoration: none;
+      color: white;
+      box-shadow:
+        0 0 15px rgba(255, 0, 0, 0.35),
+        0 0 30px rgba(255, 0, 0, 0.15);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .story-card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow:
+        0 0 25px rgba(255, 0, 0, 0.7),
+        0 0 60px rgba(255, 0, 0, 0.4);
+    }
+
+    .story-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(65%);
+    }
+
+    .card-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.95),
+        rgba(0, 0, 0, 0.25),
+        rgba(0, 0, 0, 0)
+      );
+      display: flex;
+      align-items: flex-end;
+      padding: 28px;
+    }
+
+    .card-text h2 {
+      font-size: 1.7rem;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .card-text p {
+      font-size: 0.95rem;
+      color: #e2e2e2;
+      line-height: 1.5;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 70px;
+      font-size: 0.9rem;
+      color: #b0b0b0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>The Avengers Saga</h1>
+  <p class="subtitle">
+    Four chapters. One universe. A legacy that changed everything.
+  </p>
+
+  <div class="story-grid">
+
+    <a href="part1.html" class="story-card">
+      <img src="part1.jpg" alt="The Avengers 2012">
+      <div class="card-overlay">
+        <div class="card-text">
+          <h2>Part I</h2>
+          <p>The Avengers (2012) — When heroes assembled for the first time.</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="part2.html" class="story-card">
+      <img src="part2.jpg" alt="Age of Ultron">
+      <div class="card-overlay">
+        <div class="card-text">
+          <h2>Part II</h2>
+          <p>Age of Ultron — A creation that questioned humanity itself.</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="part3.html" class="story-card">
+      <img src="part3.jpg" alt="Infinity War">
+      <div class="card-overlay">
+        <div class="card-text">
+          <h2>Part III</h2>
+          <p>Infinity War — When hope was tested and balance was broken.</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="part4.html" class="story-card">
+      <img src="part4.jpg" alt="Endgame">
+      <div class="card-overlay">
+        <div class="card-text">
+          <h2>Part IV</h2>
+          <p>Endgame — Sacrifice, unity, and the end of an era.</p>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <p class="footer">
+    “Legends fade. Stories remain.” ✨
+  </p>
+
+</body>
+</html>

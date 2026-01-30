@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Captain Marvel | Avengers</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background:
+        linear-gradient(
+          rgba(0,0,0,0.5),
+          rgba(0,0,0,0.5)
+        ),
+        url(captain\ marvel.jpg) center/cover no-repeat;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-container {
+      max-width: 900px;
+      padding: 65px;
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero-tag {
+      color: #fde68a;
+      letter-spacing: 3px;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: 3.6rem;
+      margin-bottom: 25px;
+      text-shadow:
+        0 0 15px rgba(253, 230, 138, 0.8),
+        0 0 35px rgba(253, 230, 138, 0.5);
+    }
+
+    .divider {
+      width: 140px;
+      height: 3px;
+      background: #facc15;
+      margin: 0 auto 40px auto;
+      box-shadow: 0 0 22px #facc15;
+    }
+
+    .hero-text {
+      font-size: 1.15rem;
+      line-height: 1.9;
+      color: #fef9c3;
+      margin-bottom: 45px;
+    }
+
+    .hero-text span {
+      color: #fde047;
+      font-weight: 600;
+    }
+
+    .traits {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 45px;
+    }
+
+    .trait {
+      padding: 12px 26px;
+      border-radius: 25px;
+      border: 1.8px solid #facc15;
+      font-size: 0.9rem;
+      box-shadow: 0 0 14px rgba(250,204,21,0.6);
+    }
+
+    .btn {
+      text-decoration: none;
+      padding: 13px 32px;
+      border-radius: 30px;
+      border: 2px solid #facc15;
+      color: white;
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 18px rgba(250,204,21,0.7);
+    }
+
+    .btn:hover {
+      background: #facc15;
+      color: black;
+      box-shadow: 0 0 36px rgba(250,204,21,1);
+    }
+
+    .quote {
+      margin-top: 50px;
+      font-size: 1rem;
+      color: #fef08a;
+      font-style: italic;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="hero-container">
+
+    <p class="hero-tag">COSMIC AVENGER</p>
+
+    <h1>Captain Marvel</h1>
+
+    <div class="divider"></div>
+
+    <p class="hero-text">
+      Forged by cosmic energy and driven by unbreakable will,
+      <span>Carol Danvers</span> stands among the most powerful
+      heroes in the universe.
+      <br><br>
+      She doesn’t wait for permission.
+      She doesn’t back down.
+      When worlds fall and hope fades,
+      <span>Captain Marvel arrives as the last light.</span>
+    </p>
+
+    <div class="traits">
+      <div class="trait">Cosmic Power</div>
+      <div class="trait">Leadership</div>
+      <div class="trait">Resilience</div>
+      <div class="trait">Fearless</div>
+    </div>
+
+    <a href="gallery.html" class="btn">← Back to Gallery</a>
+
+    <p class="quote">
+      “I’ve been fighting with one hand tied behind my back.”
+    </p>
+
+  </div>
+
+</body>
+</html>
